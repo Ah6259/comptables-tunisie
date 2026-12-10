@@ -1,26 +1,26 @@
 [
  {
   "page": "",
-  "nom": "recherche par nom (« AAC ») : la fiche et son téléphone s'affichent",
+  "nom": "recherche par nom (« 2 BO EXPERT AUDIT ET CONSEIL 2 BO EXPERT AUDIT ET CONSEIL ») : la fiche et son téléphone s'affichent",
   "etapes": [
    {
     "sel": "#recherche",
-    "valeur": "AAC"
+    "valeur": "2 BO EXPERT AUDIT ET CONSEIL 2 BO EXPERT AUDIT ET CONSEIL"
    }
   ],
   "lire": ".fiche-carte:not([hidden]) .fc-tel"
  },
  {
   "page": "",
-  "nom": "recherche par nom + gouvernorat (Gafsa) : nombre de résultats",
+  "nom": "recherche par nom + gouvernorat (Sousse) : nombre de résultats",
   "etapes": [
    {
     "sel": "#choix-g",
-    "valeur": "gafsa"
+    "valeur": "sousse"
    },
    {
     "sel": "#recherche",
-    "valeur": "AAC"
+    "valeur": "2 BO EXPERT AUDIT ET CONSEIL 2 BO EXPERT AUDIT ET CONSEIL"
    }
   ],
   "lire": "#compte",
@@ -30,11 +30,11 @@
  },
  {
   "page": "",
-  "nom": "recherche par gouvernorat (Gafsa) : nombre de résultats",
+  "nom": "recherche par gouvernorat (Sousse) : nombre de résultats",
   "etapes": [
    {
     "sel": "#choix-g",
-    "valeur": "gafsa"
+    "valeur": "sousse"
    }
   ],
   "lire": "#compte",
@@ -51,8 +51,8 @@
   "croissant": true
  },
  {
-  "page": "metier/comptable/gafsa/",
-  "nom": "métier (Comptables et experts-comptables) + gouvernorat (Gafsa) : nombre de résultats",
+  "page": "metier/comptable/sousse/",
+  "nom": "métier (Comptables et experts-comptables) + gouvernorat (Sousse) : nombre de résultats",
   "lire": "#compte",
   "groupe": "metier",
   "ordre": 1,
@@ -75,18 +75,18 @@
   "croissant": true
  },
  {
-  "page": "gouvernorat/gafsa/",
-  "nom": "page du gouvernorat (Gafsa) : nombre de fiches affiché",
+  "page": "gouvernorat/sousse/",
+  "nom": "page du gouvernorat (Sousse) : nombre de fiches affiché",
   "lire": ".hero .intro"
  },
  {
-  "page": "fiche/web-gafsa-oect-aac/",
-  "nom": "fiche d'un professionnel (AAC) : bouton « Appeler » avec le numéro",
+  "page": "fiche/off-oect-2538/",
+  "nom": "fiche d'un professionnel (2 BO EXPERT AUDIT ET CONSEIL 2 BO EXPERT AUDIT ET CONSEIL) : bouton « Appeler » avec le numéro",
   "lire": ".fiche a[data-clic=\"tel\"]"
  },
  {
-  "page": "metier/comptable/gafsa/",
-  "nom": "page « Comptables et experts-comptables à Gafsa » : nombre de fiches affiché",
+  "page": "metier/comptable/sousse/",
+  "nom": "page « Comptables et experts-comptables à Sousse » : nombre de fiches affiché",
   "lire": ".hero .intro"
  },
  {
