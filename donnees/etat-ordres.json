@@ -1,7 +1,6 @@
 {
  "oect": {
-  "erreur": "https://oect.org.tn/wp-admin/admin-ajax.php?action=recherche_json&per_page=500&nom=&prenom=&email=&tel=&adresse=&gouvernorat=&conseil=&type=&annee=&etat=&alpha=&page=1 : HTTP Error 503: Service Tempor",
-  "essai_depuis": "2026-12-10",
-  "panne": "10/12/2026"
+  "nombre": 1876,
+  "reussi": "2026-12-10"
  }
 }
