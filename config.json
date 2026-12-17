@@ -21,6 +21,20 @@
     "fr": "Annuaire gratuit des comptables, experts-comptables et conseillers fiscaux en Tunisie : adresse, téléphone, WhatsApp et itinéraire, gouvernorat par gouvernorat. Sans inscription.",
     "ar": "دليل مجاني للمحاسبين والخبراء المحاسبين والمستشارين الجبائيين في تونس: العنوان والهاتف وواتساب والطريق، ولاية بولاية. دون تسجيل."
   },
+  "titre_court": {
+    "fr": [
+      "Trouver un comptable en Tunisie,",
+      "par gouvernorat"
+    ],
+    "ar": [
+      "ابحث عن محاسب في تونس،",
+      "حسب الولاية"
+    ]
+  },
+  "intro_courte": {
+    "fr": "Annuaire gratuit des comptables et conseillers fiscaux : adresse, téléphone, WhatsApp et itinéraire",
+    "ar": "دليل مجاني للمحاسبين والمستشارين الجبائيين: العنوان والهاتف وواتساب والطريق"
+  },
   "description": "Annuaire gratuit des comptables, experts-comptables et conseillers fiscaux en Tunisie par gouvernorat : adresse, téléphone, WhatsApp, itinéraire. En français et en arabe.",
   "couleur": "#12687A",
   "couleur_fonce": "#0B4552",
