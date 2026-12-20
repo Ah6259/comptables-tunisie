@@ -115,11 +115,11 @@
   ],
   "liens": [
     {
-      "fr": "Calculs gratuits : salaire, impôt, crédit",
-      "ar": "حسابات مجانية: الأجر، الضريبة، القرض",
+      "fr": "Calculs gratuits",
+      "ar": "حسابات مجانية",
       "url": "https://outils.clicvia.com/",
-      "desc_fr": "Barèmes officiels, en français et en arabe",
-      "desc_ar": "حسب الجداول الرسمية، بالعربية والفرنسية",
+      "desc_fr": "Salaire, impôt, crédit",
+      "desc_ar": "الأجر، الضريبة، القرض",
       "logo": "assets/liens/outils.svg",
       "vedette": true
     },
