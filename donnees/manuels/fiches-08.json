@@ -2540,6 +2540,57 @@
     "fr": "l'Ordre des Experts Comptables de Tunisie",
     "ar": "هيئة الخبراء المحاسبين بالبلاد التونسية"
    }
+  },
+  {
+   "id": "gmaps-comptable-tunis-alpha-consult-comptable-sousse",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "Alpha Consult Comptable Sousse",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Tunisia",
+   "adresse": "01 Rue Marrakech-Khezama Est, Sousse 4051, Tunisia",
+   "tel": "52882836",
+   "site": null,
+   "horaires": null,
+   "lat": 35.84544,
+   "lon": 10.61438,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJhY3zkXmK_RIRxiMG42GTPxE",
+   "releve": "2026-12-21"
+  },
+  {
+   "id": "gmaps-comptable-tunis-cfraudit",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "CFRAUDIT",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Tunisia",
+   "adresse": "Immeuble Laguna Square Bloc A n° 6, Cité les pins، les berges du lac II, Tunis 1053, Tunisia",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.848619,
+   "lon": 10.274631,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJizXPb45L_RIR8kPw5WHOZlE",
+   "releve": "2026-12-21"
+  },
+  {
+   "id": "gmaps-comptable-ariana-cabinet-kouki-d-audit-comptable",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "Cabinet Kouki d'Audit Comptable",
+   "nom_ar": null,
+   "gouvernorat": "ariana",
+   "ville": "Tunisia",
+   "adresse": "Ennasr II, Résidence Asma, Av. Hédi Nouira, Ariana 2001, Tunisia",
+   "tel": "22644594",
+   "site": null,
+   "horaires": null,
+   "lat": 36.858299,
+   "lon": 10.161855,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJQVddU1Iz_RIRWgGp21jrmFc",
+   "releve": "2026-12-21"
   }
  ]
 }

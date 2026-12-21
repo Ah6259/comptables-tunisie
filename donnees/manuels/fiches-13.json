@@ -2372,6 +2372,23 @@
     "fr": "l'Ordre des Experts Comptables de Tunisie",
     "ar": "هيئة الخبراء المحاسبين بالبلاد التونسية"
    }
+  },
+  {
+   "id": "gmaps-comptable-tunis-chk-expertise-et-conseil",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "CHK EXPERTISE ET CONSEIL",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Tunisia",
+   "adresse": "Ariana 1073, Tunisia",
+   "tel": "25700498",
+   "site": null,
+   "horaires": null,
+   "lat": 36.86434,
+   "lon": 10.167702,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJ5Zk-E9DN4hIRG6gppoAFtLc",
+   "releve": "2026-12-21"
   }
  ]
 }

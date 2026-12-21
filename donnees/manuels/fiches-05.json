@@ -2536,6 +2536,57 @@
     "fr": "l'Ordre des Experts Comptables de Tunisie",
     "ar": "هيئة الخبراء المحاسبين بالبلاد التونسية"
    }
+  },
+  {
+   "id": "gmaps-comptable-nabeul-cabinet-hadidane-mohamed-ahmed",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "Cabinet Hadidane Mohamed Ahmed",
+   "nom_ar": null,
+   "gouvernorat": "nabeul",
+   "ville": "Nabeul",
+   "adresse": "49 Av. Habib Bourguiba, Imm. Latifa, Nabeul 8000",
+   "tel": "72272550",
+   "site": null,
+   "horaires": null,
+   "lat": 36.45192,
+   "lon": 10.735137,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJJR39gVGZAhMRlrRhxlUlS4o",
+   "releve": "2026-12-21"
+  },
+  {
+   "id": "gmaps-comptable-mahdia-cabinet-hammed-masri",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "Cabinet Hammed Masri",
+   "nom_ar": null,
+   "gouvernorat": "mahdia",
+   "ville": "Mahdia",
+   "adresse": "Av. 2 Mars 1934, Imm. Amine, Mahdia 5100",
+   "tel": "98614324",
+   "site": null,
+   "horaires": null,
+   "lat": 35.50666,
+   "lon": 11.054092,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJGXd00-gjAhMRw7MS6-zl10A",
+   "releve": "2026-12-21"
+  },
+  {
+   "id": "gmaps-comptable-kairouan-bmac-expert-comptable",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "BMAC expert comptable",
+   "nom_ar": null,
+   "gouvernorat": "kairouan",
+   "ville": null,
+   "adresse": "Kairouan 3100",
+   "tel": "98173039",
+   "site": null,
+   "horaires": null,
+   "lat": 35.696622,
+   "lon": 10.104096,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJtevY2ZXF_RIRYX4XTSE-6dU",
+   "releve": "2026-12-21"
   }
  ]
 }

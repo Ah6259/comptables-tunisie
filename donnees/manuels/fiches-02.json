@@ -2696,6 +2696,23 @@
     "fr": "l'Ordre des Experts Comptables de Tunisie",
     "ar": "هيئة الخبراء المحاسبين بالبلاد التونسية"
    }
+  },
+  {
+   "id": "gmaps-comptable-tunis-cabinet-hanen-ganaouba-comptabilite-et-consul",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "Cabinet Hanen Ganaouba comptabilité et consulting",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Le Bardo",
+   "adresse": "9 Av. Habib Bourguiba, Le Bardo 2000",
+   "tel": "58520236",
+   "site": null,
+   "horaires": null,
+   "lat": 36.810085,
+   "lon": 10.139269,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJadAauZMz_RIRIBbP7jyPspc",
+   "releve": "2026-12-21"
   }
  ]
 }
