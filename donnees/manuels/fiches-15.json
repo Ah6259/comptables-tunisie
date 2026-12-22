@@ -245,6 +245,40 @@
    "releve": "06/10/2026"
   },
   {
+   "id": "gmaps-comptable-tunis-cabinet-d-expert-comptable-mounir-hedhili",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "Cabinet d'Expert Comptable Mounir Hedhili",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Monastir",
+   "adresse": "Imm. Bouzgarrou, Place du Savoir, Monastir",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.766643,
+   "lon": 10.831871,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJW_kPCQATAhMRRpFNadq9NP0",
+   "releve": "2026-12-21"
+  },
+  {
+   "id": "gmaps-comptable-gafsa-mohamed-chaabani-comptable",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "Mohamed Chaabani Comptable",
+   "nom_ar": null,
+   "gouvernorat": "gafsa",
+   "ville": "Gafsa",
+   "adresse": "Imm. Khlil, Rue Banafsej, Gafsa 2100",
+   "tel": "22922127",
+   "site": null,
+   "horaires": null,
+   "lat": 34.420993,
+   "lon": 8.788526,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJMyzy8qOX-BIRaYS3HlP7SFU",
+   "releve": "2026-12-21"
+  },
+  {
    "id": "off-oect-1857",
    "source": "officiel",
    "metier": "comptable",
@@ -2553,40 +2587,6 @@
     "fr": "l'Ordre des Experts Comptables de Tunisie",
     "ar": "هيئة الخبراء المحاسبين بالبلاد التونسية"
    }
-  },
-  {
-   "id": "gmaps-comptable-tunis-cabinet-d-expert-comptable-mounir-hedhili",
-   "source": "web",
-   "metier": "comptable",
-   "nom": "Cabinet d'Expert Comptable Mounir Hedhili",
-   "nom_ar": null,
-   "gouvernorat": "tunis",
-   "ville": "Monastir",
-   "adresse": "Imm. Bouzgarrou, Place du Savoir, Monastir",
-   "tel": null,
-   "site": null,
-   "horaires": null,
-   "lat": 35.766643,
-   "lon": 10.831871,
-   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJW_kPCQATAhMRRpFNadq9NP0",
-   "releve": "2026-12-21"
-  },
-  {
-   "id": "gmaps-comptable-gafsa-mohamed-chaabani-comptable",
-   "source": "web",
-   "metier": "comptable",
-   "nom": "Mohamed Chaabani Comptable",
-   "nom_ar": null,
-   "gouvernorat": "gafsa",
-   "ville": "Gafsa",
-   "adresse": "Imm. Khlil, Rue Banafsej, Gafsa 2100",
-   "tel": "22922127",
-   "site": null,
-   "horaires": null,
-   "lat": 34.420993,
-   "lon": 8.788526,
-   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJMyzy8qOX-BIRaYS3HlP7SFU",
-   "releve": "2026-12-21"
   }
  ]
 }

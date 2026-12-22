@@ -186,6 +186,40 @@
    "releve": "06/10/2026"
   },
   {
+   "id": "gmaps-comptable-tunis-a",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "A",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Tunisia",
+   "adresse": "Zone Sahel, Sousse 4059, Tunisia",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.833758,
+   "lon": 10.626902,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJH29kx191AhMR0Pzc1jPJrAA",
+   "releve": "2026-12-21"
+  },
+  {
+   "id": "gmaps-comptable-tunis-cabinet-enis-abid",
+   "source": "web",
+   "metier": "comptable",
+   "nom": "Cabinet Enis Abid",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Tunisia",
+   "adresse": "45, Av. Habib Bourguiba, Le Colisée, Bureau 326 - Tunisie, Esc. D, Tunis 1000, Tunisia",
+   "tel": "54000040",
+   "site": null,
+   "horaires": null,
+   "lat": 36.800566,
+   "lon": 10.181828,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJy6DBqdM1_RIREtfkYFQbZKw",
+   "releve": "2026-12-21"
+  },
+  {
    "id": "off-oect-1346",
    "source": "officiel",
    "metier": "comptable",
@@ -216,27 +250,6 @@
    "ville": "Tunis",
    "adresse": "EY Tower Avenue Fadhel Ben Achour Centre Urbain Nord Tunis 1082",
    "tel": "70749111",
-   "site": null,
-   "horaires": null,
-   "lat": null,
-   "lon": null,
-   "source_url": "https://www.oect.org.tn/fr/annuaire",
-   "releve": "10/12/2026",
-   "source_nom": {
-    "fr": "l'Ordre des Experts Comptables de Tunisie",
-    "ar": "هيئة الخبراء المحاسبين بالبلاد التونسية"
-   }
-  },
-  {
-   "id": "off-oect-1566",
-   "source": "officiel",
-   "metier": "comptable",
-   "nom": "Enis Abid",
-   "nom_ar": null,
-   "gouvernorat": "tunis",
-   "ville": "Tunis",
-   "adresse": "30 AVENUE EL SAOUED EL MANAR TUNIS 2092",
-   "tel": "98543653",
    "site": null,
    "horaires": null,
    "lat": null,
@@ -2515,40 +2528,6 @@
     "fr": "l'Ordre des Experts Comptables de Tunisie",
     "ar": "هيئة الخبراء المحاسبين بالبلاد التونسية"
    }
-  },
-  {
-   "id": "gmaps-comptable-tunis-a",
-   "source": "web",
-   "metier": "comptable",
-   "nom": "A",
-   "nom_ar": null,
-   "gouvernorat": "tunis",
-   "ville": "Tunisia",
-   "adresse": "Zone Sahel, Sousse 4059, Tunisia",
-   "tel": null,
-   "site": null,
-   "horaires": null,
-   "lat": 35.833758,
-   "lon": 10.626902,
-   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJH29kx191AhMR0Pzc1jPJrAA",
-   "releve": "2026-12-21"
-  },
-  {
-   "id": "gmaps-comptable-tunis-cabinet-enis-abid",
-   "source": "web",
-   "metier": "comptable",
-   "nom": "Cabinet Enis Abid",
-   "nom_ar": null,
-   "gouvernorat": "tunis",
-   "ville": "Tunisia",
-   "adresse": "45, Av. Habib Bourguiba, Le Colisée, Bureau 326 - Tunisie, Esc. D, Tunis 1000, Tunisia",
-   "tel": "54000040",
-   "site": null,
-   "horaires": null,
-   "lat": 36.800566,
-   "lon": 10.181828,
-   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJy6DBqdM1_RIREtfkYFQbZKw",
-   "releve": "2026-12-21"
   }
  ]
 }

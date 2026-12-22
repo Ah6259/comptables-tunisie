@@ -203,6 +203,23 @@
    "releve": "06/10/2026"
   },
   {
+   "id": "gmaps-conseiller-fiscal-ariana-ch-fisc-solutions",
+   "source": "web",
+   "metier": "conseiller-fiscal",
+   "nom": "CH FISC Solutions",
+   "nom_ar": null,
+   "gouvernorat": "ariana",
+   "ville": "Ariana",
+   "adresse": "13 Av. Habib Bourguiba 4e ét. B16, Ariana 2080",
+   "tel": "92922076",
+   "site": null,
+   "horaires": null,
+   "lat": 36.857634,
+   "lon": 10.188689,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJQ3xwUuo1_RIRSmJ7iSgzqN4",
+   "releve": "2026-12-21"
+  },
+  {
    "id": "off-oect-11139",
    "source": "officiel",
    "metier": "comptable",
@@ -2469,23 +2486,6 @@
     "fr": "l'Ordre des Experts Comptables de Tunisie",
     "ar": "هيئة الخبراء المحاسبين بالبلاد التونسية"
    }
-  },
-  {
-   "id": "gmaps-conseiller-fiscal-ariana-ch-fisc-solutions",
-   "source": "web",
-   "metier": "conseiller-fiscal",
-   "nom": "CH FISC Solutions",
-   "nom_ar": null,
-   "gouvernorat": "ariana",
-   "ville": "Ariana",
-   "adresse": "13 Av. Habib Bourguiba 4e ét. B16, Ariana 2080",
-   "tel": "92922076",
-   "site": null,
-   "horaires": null,
-   "lat": 36.857634,
-   "lon": 10.188689,
-   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJQ3xwUuo1_RIRSmJ7iSgzqN4",
-   "releve": "2026-12-21"
   }
  ]
 }
